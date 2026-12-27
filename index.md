@@ -6,59 +6,59 @@ title: Jonathon Miller | Software Engineer
 <section class="hero" aria-labelledby="intro-heading">
   <h1 id="intro-heading">Jonathon Miller</h1>
   <p class="role">Software Engineer I · B.S. Computer Science, Software Engineering</p>
-  <p>I build practical software that automates repetitive work, connects systems, and makes data easier to use. My experience spans Python and C# automation, full-stack development, Android applications, databases, and embedded systems. I am particularly interested in reliable automation and developer tooling.</p>
+  <p>I'm a software engineer in Pennsylvania. At work I write software that takes over slow manual jobs, like creating and printing engineering drawings. I've also built web apps, an Android app and a Raspberry Pi project.</p>
 </section>
 
 <section aria-labelledby="selected-projects">
-  <h2 id="selected-projects">Selected projects</h2>
+  <h2 id="selected-projects">Projects</h2>
   <div class="project-grid">
     <article class="project">
-      <h3>Animal Shelter Explorer</h3>
+      <h3>Animal Shelter Dashboard</h3>
       <p class="stack">Python · Dash · Plotly · MongoDB · GitHub Actions</p>
-      <p>A read-only dashboard for browsing, filtering, and visualizing animal records. The standalone portfolio companion runs without credentials using synthetic sample data and includes automated tests. The original academic notebook is preserved alongside it.</p>
-      <div class="project-links"><a href="https://github.com/jonathoncmiller/animal-shelter-dashboard">Public repository</a><a href="https://github.com/jonathoncmiller/animal-shelter-dashboard/actions">CI test results</a></div>
+      <p>A dashboard for searching and filtering shelter animals, with a chart and a map. It comes with sample data, so you can run it without a database. My original class notebook is in the repo too.</p>
+      <div class="project-links"><a href="https://github.com/jonathoncmiller/animal-shelter-dashboard">Code</a><a href="https://github.com/jonathoncmiller/animal-shelter-dashboard/actions">Test results</a></div>
     </article>
     <article class="project">
       <h3>Android Inventory Manager</h3>
       <p class="stack">Java · Android SDK · SQLite · Data structures</p>
-      <p>A mobile inventory app enhanced through my computer science capstone. Improvements include input validation, configurable low-stock alerts, inventory search and sorting, password hashing, and a database migration intended to preserve existing records.</p>
-      <div class="project-links"><a href="Enhanced_InventoryApp.zip">Enhanced source</a><a href="https://youtu.be/BFIsAFYsyBM">Code review</a><a href="capstone.html#software-design-and-engineering">Case study</a></div>
+      <p>An Android app for tracking inventory. For my capstone I added search and sorting, low-stock text alerts, better input checks and hashed passwords. I also changed database upgrades so they keep existing records.</p>
+      <div class="project-links"><a href="Enhanced_InventoryApp.zip">Code (ZIP)</a><a href="https://youtu.be/BFIsAFYsyBM">Code review video</a><a href="capstone.html#software-design-and-engineering">Write-up</a></div>
     </article>
     <article class="project">
       <h3>Travlr Getaways</h3>
       <p class="stack">Angular · Node.js · Express · MongoDB · REST APIs · JWT</p>
-      <p>A MEAN-stack travel application with a customer-facing website, database-backed trip listings, and authenticated Angular administration. It demonstrates API design, separation of concerns, reusable UI components, and authentication-aware testing.</p>
-      <span class="source-status">Source private pending coursework review</span>
+      <p>A travel site I built for my full-stack class. Customers can look through trips, and staff can log in to an Angular app to add and edit them. Both use the same REST API.</p>
+      <span class="source-status">Code is private</span>
     </article>
     <article class="project">
       <h3>Raspberry Pi Thermostat</h3>
       <p class="stack">Python · GPIO · I2C · UART · State machines</p>
-      <p>An embedded prototype that reads an AHT20 temperature sensor, handles hardware button inputs, drives LED indicators and an LCD, and reports state over serial. The prototype simulates thermostat behavior rather than controlling live HVAC equipment.</p>
-      <span class="source-status">Source private pending coursework review</span>
+      <p>A thermostat prototype that reads a temperature sensor, has buttons to change settings, and shows its status on an LCD and LEDs. It doesn't control a real heating system.</p>
+      <span class="source-status">Code is private</span>
     </article>
   </div>
 </section>
 
 <section aria-labelledby="technical-focus">
-  <h2 id="technical-focus">Technical focus</h2>
+  <h2 id="technical-focus">Skills</h2>
   <ul class="skills">
     <li><strong>Languages:</strong> Python, C#, Java, TypeScript, JavaScript, C++, SQL</li>
     <li><strong>Web &amp; apps:</strong> Node.js, Express, Angular, React, Next.js, Android</li>
-    <li><strong>Data:</strong> SQLite, MongoDB, REST APIs, validation, visualization</li>
-    <li><strong>Practices:</strong> Git, GitHub Actions, debugging, testing, documentation</li>
-    <li><strong>Interests:</strong> Process automation, local language models, practical software tools</li>
+    <li><strong>Data:</strong> SQLite, MongoDB, REST APIs</li>
+    <li><strong>Tools:</strong> Git, GitHub Actions, Docker, Linux</li>
+    <li><strong>Interests:</strong> Automation, local language models</li>
   </ul>
 </section>
 
 <section aria-labelledby="experience">
-  <h2 id="experience">Professional experience &amp; education</h2>
-  <p>I work as a Software Engineer I, building and maintaining automation and application tooling. I earned my B.S. in Computer Science with a concentration in Software Engineering from Southern New Hampshire University in 2026. Proprietary workplace and business source code is not included in this public portfolio.</p>
+  <h2 id="experience">Work and education</h2>
+  <p>I work as a Software Engineer I, where I build automation software. Before that I was a draftsman and material estimator at the same company. I finished my B.S. in Computer Science at Southern New Hampshire University in 2026, with a concentration in Software Engineering. My work code is private, so it isn't posted here.</p>
 </section>
 
 <section aria-labelledby="academic-capstone">
-  <h2 id="academic-capstone">Academic capstone</h2>
+  <h2 id="academic-capstone">Capstone</h2>
   <div class="academic">
-    <p>The complete original ePortfolio—including written reflections, source archives, and enhancement narratives—is preserved on the <a href="capstone.html">academic capstone page</a>.</p>
+    <p>My full capstone, including the write-ups and code, is on the <a href="capstone.html">capstone page</a>.</p>
     <h3 id="professional-self-assessment">Professional Self-Assessment</h3><p><a href="capstone.html#professional-self-assessment">Read self-assessment</a> · <a href="Professional_Self_Assessment.docx">Download document</a></p>
     <h3 id="code-review">Code Review</h3><p><a href="https://youtu.be/BFIsAFYsyBM">Watch the original code review</a></p>
     <h3 id="software-design-and-engineering">Software Design and Engineering</h3><p><a href="capstone.html#software-design-and-engineering">Read engineering enhancement</a> · <a href="Software_Design_and_Engineering_Narrative.docx">Download narrative</a></p>
