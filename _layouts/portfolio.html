@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jonathon Miller — software engineer, automation developer, and computer science graduate.">
+  <title>{{ page.title | escape }}</title>
+  <style>
+    :root{color-scheme:light;--ink:#152a39;--muted:#4e6575;--accent:#087f8c;--line:#dce7eb;--paper:#fff;--bg:#f4f8f9;--shadow:0 6px 24px rgba(21,42,57,.055)}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:#086b78;text-decoration:underline;text-underline-offset:3px}a:hover{color:#034653}a:focus-visible{outline:3px solid #ed9f42;outline-offset:4px}
+    .site-header{background:var(--paper);border-bottom:1px solid var(--line)}.nav{max-width:1100px;margin:auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.brand{font-weight:750;color:var(--ink);text-decoration:none;letter-spacing:-.02em}.nav-links{display:flex;flex-wrap:wrap;gap:20px}.nav-links a{font-size:.92rem;text-decoration:none;font-weight:650}
+    main{max-width:1100px;margin:0 auto;padding:48px 28px 64px}.hero{max-width:850px;padding:4px 0 32px}.hero h1{font-size:clamp(2.55rem,5.6vw,4.7rem);letter-spacing:-.06em;font-weight:780;line-height:1.03;margin:8px 0 16px}.role{font-weight:650;color:var(--accent);font-size:clamp(1rem,2.1vw,1.2rem);margin:0 0 15px}.hero p:not(.role){font-size:1.13rem;color:var(--muted);max-width:780px;margin-bottom:0}
+    h2{font-size:1.65rem;letter-spacing:-.025em;margin:45px 0 18px}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}.project h3{font-size:1.22rem;line-height:1.3;margin:0 0 8px;letter-spacing:-.02em}.stack{font-size:.85rem;color:#0b6873;font-weight:700;margin:0 0 12px}.project p:not(.stack){margin:0 0 16px;color:var(--muted)}.project .project-links{margin: auto 0 0;font-size:.9rem;font-weight:650;display:flex;flex-wrap:wrap;gap:5px 16px}.source-status{color:var(--muted);font-size:.85rem;font-weight:600;margin-top:auto}.skills{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin:0;padding:0;list-style:none}.skills li{border-left:3px solid #b4d7dc;padding:3px 12px;color:var(--muted)}.skills strong{color:var(--ink)}.academic{background:var(--paper);border:1px solid var(--line);padding:24px;border-radius:14px}.academic h3{margin:20px 0 4px;font-size:1.03rem}.academic p{margin:6px 0;color:var(--muted)}footer{max-width:1100px;margin:auto;border-top:1px solid var(--line);padding:20px 28px;color:var(--muted);font-size:.85rem}
+    @media(max-width:650px){main{padding:28px 16px 42px}.nav{padding:14px 16px}.nav-links{gap:14px}.project-grid,.skills{grid-template-columns:1fr}.project,.academic{padding:19px}.hero{padding-bottom:12px}}
+  </style>
+</head>
+<body>
+  <header class="site-header"><nav class="nav" aria-label="Site navigation"><a class="brand" href="/">Jonathon Miller</a><div class="nav-links"><a href="https://github.com/jonathoncmiller">GitHub</a><a href="https://www.linkedin.com/in/jonmiller-cs/">LinkedIn</a><a href="/capstone.html">Academic capstone</a></div></nav></header>
+  <main>{{ content }}</main>
+  <footer>Jonathon Miller · Software engineering portfolio</footer>
+</body>
+</html>
