@@ -28,7 +28,7 @@ title: Jonathon Miller | Software Engineer
       <h3>Travlr Getaways</h3>
       <p class="stack">Angular · Node.js · Express · MongoDB · REST APIs · JWT</p>
       <p>A travel site I built for my full-stack class. Customers can look through trips, and staff can log in to an Angular app to add and edit them. Both use the same REST API.</p>
-      <span class="source-status">Code is private</span>
+      <div class="project-links"><a href="https://github.com/jonathoncmiller/travlr-fullstack">Code</a></div>
     </article>
     <article class="project">
       <h3>Raspberry Pi Thermostat</h3>
